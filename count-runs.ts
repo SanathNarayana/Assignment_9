@@ -23,4 +23,3 @@ function countRuns(bits: string): { bit: string; count: number }[] {
     return result;
 }
 export { countRuns };
-console.log(countRuns(''));
