@@ -13,7 +13,7 @@ test('returns array with single object for identical bits', () => {
 });
 test('returns array of objects for alternating bits', () => {
     expect(countRuns('1010')).toEqual([{ bit: '1', count: 1 }, { bit: '0', count: 1 }, { bit: '1', count: 1 }, { bit: '0', count: 1 }]);
-});
+})
 test('returns array with single object for single bit', () => {
     expect(countRuns('1')).toEqual([{ bit: '1', count: 1 }]);
 });
